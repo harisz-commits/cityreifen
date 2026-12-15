@@ -17,3 +17,7 @@ Zur Rückkehr zum alten Layout das bisherige Theme wieder aktivieren.
 ## Paket
 
 Der Inhalt des Repositorys gehört in den Ordner wp-content/themes/cityreifen. Für eine Installation als ZIP den Ordner cityreifen mit style.css und index.php auf der ersten Ordnerebene archivieren.
+
+## Google-Bewertungen
+
+Manuell geprüfte Momentaufnahme in parts/home.html. Bei Änderungen den Gesamtwert, die anteilige Sternfüllung in style.css, Anzahl, aria-label und Standdatum zusammen anpassen. Die drei ausgewählten Zitate sind Auszüge. Es werden keine Daten automatisch von Google abgerufen.

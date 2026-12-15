@@ -1,6 +1,6 @@
 /*
 Theme Name: City Reifen Sport
-Version: 1.1.0
+Version: 1.1.1
 Requires PHP: 7.4
 Text Domain: cityreifen
 */
@@ -109,3 +109,20 @@ h2{font-size:10vw}.brands>div{grid-template-columns:1fr 1fr}.related>div{grid-te
 footer{display:grid;gap:17px}.contact dd{overflow-wrap:anywhere}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+#bewertungen{display:grid;grid-template-columns:34% 1fr;gap:6vw;border-top:1px solid var(--line);align-items:center;padding-block:4.5vw}
+.cr-score h2{font-size:clamp(29px,3.2vw,56px)}
+.cr-score a{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:15px 0 8px}
+.cr-score strong{font:italic 800 clamp(66px,6.6vw,112px)/1 Barlow,sans-serif}
+.cr-stars{display:inline-flex;gap:.12em;font-size:16px;vertical-align:middle}
+.cr-stars i{display:block;width:1em;height:1em;background:var(--accent);clip-path:polygon(50% 1%,62% 35%,100% 37%,70% 60%,80% 98%,50% 76%,20% 98%,30% 60%,0 37%,38% 35%)}
+.cr-score .cr-stars{font-size:clamp(21px,2.1vw,36px)}
+.cr-score i:last-child{background:linear-gradient(90deg,var(--accent) 50%,var(--line) 50%)}
+.cr-total{flex-basis:100%;font-weight:bold;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:5px}
+.cr-score small{color:var(--soft)}
+.cr-quotes figure{display:grid;grid-template-columns:130px 1fr;gap:20px;align-items:center;margin:0;padding:20px 0;border-bottom:1px solid var(--line)}
+.cr-quotes figcaption{margin:0;color:var(--ink);font-weight:bold;font-size:15px}
+.cr-quotes figcaption>span{display:block;margin-top:3px}
+.cr-quotes blockquote{margin:0;color:var(--soft);font-size:clamp(17px,1.35vw,22px);line-height:1.45}
+@media(max-width:900px){#bewertungen{grid-template-columns:1fr;padding-block:40px;gap:32px}.cr-score h2{font-size:clamp(27px,8vw,42px)}}
+@media(max-width:540px){.cr-quotes figure{grid-template-columns:1fr;gap:8px}.cr-quotes figcaption{display:flex;gap:14px;align-items:center}.cr-quotes figcaption>span{margin:0}}
