@@ -1,6 +1,6 @@
 # City Reifen Sport
 
-Klassisches WordPress-Theme für cityreifen.at. Alle sechs Motive sind mit Gemini generiert und als lokale WebP-Dateien enthalten. Die Fotos sind Illustrationen. Das Logo ist als SVG eingebettet.
+Klassisches WordPress-Theme für cityreifen.at. Die sechs Fahrzeug- und Produktmotive sind mit Gemini generiert und als lokale WebP-Dateien enthalten. Die Fotos sind Illustrationen. Die Innenaufnahmen auf der Kontaktseite stammen aus der bisherigen Website. Barlow Condensed wird lokal eingebunden, die Lizenz steht in assets/OFL.txt. Das Logo ist als SVG eingebettet.
 
 ## Installation
 
@@ -10,7 +10,7 @@ Klassisches WordPress-Theme für cityreifen.at. Alle sechs Motive sind mit Gemin
 
 ## Bearbeiten
 
-Im Seiteneditor unter „City Reifen – Seiteninhalt“ die Texte innerhalb der HTML-Vorlage bearbeiten. Platzhalter, Struktur und Klassen unverändert lassen. Das Feld leeren und speichern, um die jeweilige Standardvorlage wiederherzustellen. Die bisherigen Divi-Inhalte bleiben im normalen Editor gespeichert. Sie werden bei aktivem Sport-Theme auf diesen acht Seiten ausgeblendet. Daten in mehreren Vorlagen wie Preisangaben auf Startseite und Detailseite gemeinsam aktualisieren. Die Kontaktleiste wird in site.js definiert.
+Im Seiteneditor unter „City Reifen – Seiteninhalt“ die Texte innerhalb der HTML-Vorlage bearbeiten. Platzhalter, Struktur und Klassen unverändert lassen. Das Feld leeren und speichern, um die jeweilige Standardvorlage wiederherzustellen. Die bisherigen Divi-Inhalte bleiben im normalen Editor gespeichert. Sie werden bei aktivem Sport-Theme auf diesen acht Seiten ausgeblendet. Daten in mehreren Vorlagen wie Preisangaben auf Startseite und Detailseite gemeinsam aktualisieren. Die Kontaktdaten in parts/header.html und parts/footer.html bei Änderungen ebenfalls anpassen.
 
 Zur Rückkehr zum alten Layout das bisherige Theme wieder aktivieren.
 
