@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 100" width="620" height="200" role="img" aria-label="City Reifen">
+<circle cx="97" cy="50" r="49" fill="#f28a11"/>
+<g fill="white" stroke="#101113" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke fill" transform="translate(12 19) skewX(-16)">
+<path d="M45 11H32Q32 8 28 8H18Q13 8 13 13V16Q13 21 18 21H28Q32 21 32 17H45Q45 29 31 29H14Q0 29 0 17V12Q0 0 14 0H31Q45 0 45 11Z"/>
+<path d="M50 0H63V29H50Z M67 0H108V8H94V29H81V8H67Z M110 0H125L135 11L145 0H160L141 19V29H128V19Z"/>
+<g transform="translate(68 34)">
+<path fill-rule="evenodd" d="M0 0H34Q44 0 44 9V11Q44 19 36 20L46 30H30L22 21H13V30H0ZM13 8V14H28Q31 14 31 11Q31 8 28 8Z"/>
+<path id="letter-e" d="M50 0H89V7.5H63V11.5H87V18.5H63V22.5H89V30H50Z"/>
+<path d="M94 0H107V30H94Z M112 0H150V8H125V13H148V20H125V30H112Z"/>
+<use href="#letter-e" x="105"/>
+<path d="M199 0H213L232 16V0H244V30H230L211 14V30H199Z"/>
+</g></g></svg>
