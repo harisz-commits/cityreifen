@@ -12,8 +12,8 @@ add_action('after_setup_theme', function () {
     add_theme_support('html5', ['style','script','gallery','caption']);
 });
 add_action('wp_enqueue_scripts', function () {
-    wp_enqueue_style('cityreifen',get_stylesheet_uri(),[], '1.1.1');
-    wp_enqueue_script('cityreifen',get_theme_file_uri('site.js'),[], '1.1.1', true);
+    wp_enqueue_style('cityreifen',get_stylesheet_uri(),[], '1.1.2');
+    wp_enqueue_script('cityreifen',get_theme_file_uri('site.js'),[], '1.1.2', true);
 });
 function cr_part($name) {
     if (!isset(cr_pages()[$name]) && !in_array($name,['header','footer'],true)) return;

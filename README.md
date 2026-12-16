@@ -16,7 +16,7 @@ Zur Rückkehr zum alten Layout das bisherige Theme wieder aktivieren.
 
 ## Paket
 
-Der Inhalt des Repositorys gehört in den Ordner wp-content/themes/cityreifen. Für eine Installation als ZIP den Ordner cityreifen mit style.css und index.php auf der ersten Ordnerebene archivieren.
+Der Inhalt des Repositorys gehört in den Ordner wp-content/themes/cityreifen-112. Für eine Installation als ZIP den Ordner cityreifen-112 mit style.css und index.php auf der ersten Ordnerebene archivieren.
 
 ## Google-Bewertungen
 

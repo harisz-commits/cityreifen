@@ -8,7 +8,11 @@
 </head>
 <body <?php body_class(); ?>>
 <?php
-wp_body_open();
+if ( function_exists( 'wp_body_open' ) ) {
+    wp_body_open();
+} else {
+    do_action( 'wp_body_open' );
+}
 cr_part('header');
 $slug = is_front_page() ? 'home' : (is_page() ? cr_slug(get_queried_object_id()) : '');
 if (is_singular() && post_password_required()) {
